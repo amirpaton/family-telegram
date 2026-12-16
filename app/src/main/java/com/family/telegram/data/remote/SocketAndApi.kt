@@ -11,7 +11,7 @@ import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.RequestBody.Companion.toRequestBody
 import java.util.concurrent.TimeUnit
 
-const val BASE_HOST = "10.0.2.2:8000" // برای گوشی واقعی IP سیستم یا سرور را وارد کنید
+const val BASE_HOST = "YOUR_CLOUD_SERVER_HOST" // برای گوشی واقعی IP سیستم یا سرور را وارد کنید
 const val HTTP_BASE = "http://$BASE_HOST"
 const val WS_BASE = "ws://$BASE_HOST/ws"
 
@@ -159,3 +159,4 @@ class RealtimeSocket(private val client: OkHttpClient) {
         webSocket?.close(1000, "logout")
     }
 }
+
