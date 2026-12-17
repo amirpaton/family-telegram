@@ -1,4 +1,5 @@
-﻿package com.family.telegram.ui.screens
+package com.family.telegram.ui.screens
+import androidx.compose.runtime.collectAsState
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
@@ -37,10 +38,10 @@ fun ChatScreen(
     onBack: () -> Unit
 ) {
     val tg = LocalTelegramColors.current
-    val messages by vm.observeMessages(chat.id).collectAsState(initial = emptyList())
-    val typingMap by vm.typingStatusByChat.collectAsState()
+    val messages = vm.observeMessages(chat.id).collectAsState(initial .collectAsState()= emptyList())
+    val typingMap = vm.typingStatusByChat.collectAsState()
     val typingText = typingMap[chat.id]
-    var inputText by remember { mutableStateOf("") }
+    var inputText = remember { mutableStateOf("") }.collectAsState()
 
     DisposableEffect(chat.id) {
         vm.enterChat(chat.id)

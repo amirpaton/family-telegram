@@ -1,4 +1,4 @@
-﻿package com.family.telegram.viewmodel
+package com.family.telegram.viewmodel
 
 import android.app.Application
 import android.content.Context
